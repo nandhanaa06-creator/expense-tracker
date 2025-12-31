@@ -1,0 +1,75 @@
+.profile-wrapper {
+  display: flex;
+  justify-content: center;
+  margin-top: 40px;
+}
+
+.profile-card {
+  width: 380px;
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 30px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.avatar {
+  width: 70px;
+  height: 70px;
+  background: #6366f1;
+  color: white;
+  font-size: 32px;
+  font-weight: bold;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 15px;
+}
+
+.profile-title {
+  margin: 10px 0 5px;
+  font-size: 24px;
+}
+
+.profile-email {
+  color: #6b7280;
+  font-size: 14px;
+  margin-bottom: 25px;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.stat {
+  padding: 15px;
+  border-radius: 12px;
+  font-weight: 600;
+}
+
+.stat h4 {
+  margin-bottom: 6px;
+  font-size: 14px;
+}
+
+.stat p {
+  font-size: 16px;
+}
+
+.income {
+  background: #ecfdf5;
+  color: #047857;
+}
+
+.expense {
+  background: #fef2f2;
+  color: #b91c1c;
+}
+
+.transactions {
+  background: #eef2ff;
+  color: #4338ca;
+}

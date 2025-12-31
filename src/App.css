@@ -1,0 +1,190 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+.container {
+  max-width: 400px;
+  margin: 60px auto;
+  background: white;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.balance {
+  text-align: center;
+  margin: 20px 0;
+}
+
+.inc-exp {
+  display: flex;
+  justify-content: space-between;
+  margin: 20px 0;
+}
+
+.inc-exp div {
+  width: 45%;
+  padding: 10px;
+  text-align: center;
+  background: #f8f9fa;
+  border-radius: 8px;
+}
+
+.money.plus {
+  color: green;
+}
+
+.money.minus {
+  color: red;
+}
+
+.list {
+  list-style: none;
+  margin-bottom: 20px;
+}
+
+.list li {
+  background: #fff;
+  padding: 10px;
+  margin: 10px 0;
+  display: flex;
+  justify-content: space-between;
+  border-right: 5px solid;
+}
+
+.list li.plus {
+  border-color: green;
+}
+
+.list li.minus {
+  border-color: red;
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  background: #6c5ce7;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+input {
+  width: 100%;
+  padding: 8px;
+  margin: 8px 0;
+}
+.auth-btn {
+  width: 100%;
+  padding: 12px;
+  background-color: #6366f1; /* blue-violet */
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.auth-btn:hover {
+  background-color: #4f46e5;
+}
+.add-form input,
+.add-form select {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+}
+
+.add-form select {
+  background: white;
+}
+/* 🌙 DARK MODE BASE */
+body.dark {
+  background-color: #0f172a;
+  color: #e5e7eb;
+}
+
+/* Containers */
+body.dark .container,
+body.dark .profile-card,
+body.dark .transactions-wrapper {
+  background: #020617;
+  color: #e5e7eb;
+}
+
+/* Navbar */
+body.dark .navbar {
+  background: #020617;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.6);
+}
+
+/* Buttons */
+body.dark button {
+  background-color: #6366f1;
+  color: white;
+}
+
+/* Inputs */
+body.dark input,
+body.dark select {
+  background: #020617;
+  color: white;
+  border: 1px solid #334155;
+}
+
+/* Transaction items */
+body.dark .plus {
+  background: #022c22;
+  color: #86efac;
+}
+
+body.dark .minus {
+  background: #450a0a;
+  color: #fca5a5;
+}
